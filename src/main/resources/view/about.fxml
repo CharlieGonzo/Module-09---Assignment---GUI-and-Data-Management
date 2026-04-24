@@ -1,21 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.control.TextArea?>
-<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1">
-   <children>
-      <TextArea layoutX="6.0" layoutY="51.0" prefHeight="343.0" prefWidth="584.0" text="Your text goes here " wrapText="true">
-         <font>
-            <Font name="System Bold" size="16.0" />
-         </font>
-      </TextArea>
-      <Label alignment="TOP_LEFT" layoutX="8.0" layoutY="11.0" prefHeight="44.0" prefWidth="542.0" text="Developer: MM mM">
-         <font>
-            <Font name="System Bold" size="26.0" />
-         </font>
-      </Label>
-   </children>
-</AnchorPane>
+<VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="600.0" spacing="12.0"
+      style="-fx-background-color: #f4f4f4;"
+      xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <padding><Insets bottom="30.0" left="40.0" right="40.0" top="30.0" /></padding>
+    <children>
+
+        <ImageView fitHeight="80.0" fitWidth="80.0" pickOnBounds="true" preserveRatio="true">
+            <image><Image url="@../images/fsclogo.png" /></image>
+        </ImageView>
+
+        <Label text="Farmingdale Student Portal" style="-fx-text-fill: #111386;">
+            <font><Font name="System Bold" size="26.0" /></font>
+        </Label>
+
+        <Label text="CSC 311 — Database UI  |  Version 1.0" style="-fx-text-fill: #555;">
+            <font><Font size="13.0" /></font>
+        </Label>
+
+        <Separator prefWidth="520.0">
+            <VBox.margin><Insets bottom="5.0" top="5.0" /></VBox.margin>
+        </Separator>
+
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <Label text="Developer:" style="-fx-font-weight: bold;"><font><Font size="14.0" /></font></Label>
+            <Label text="Charles Gonzalez Jr"><font><Font size="14.0" /></font></Label>
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <Label text="Institution:" style="-fx-font-weight: bold;"><font><Font size="14.0" /></font></Label>
+            <Label text="Farmingdale State College"><font><Font size="14.0" /></font></Label>
+        </HBox>
+
+        <Separator prefWidth="520.0">
+            <VBox.margin><Insets bottom="5.0" top="5.0" /></VBox.margin>
+        </Separator>
+
+        <Label text="Features" style="-fx-text-fill: #111386;">
+            <font><Font name="System Bold" size="16.0" /></font>
+        </Label>
+
+        <Label wrapText="true" prefWidth="520.0"
+               text="• Full CRUD student record management&#10;• Major dropdown with predefined enum values (CS, CPIS, English, Business, Mathematics, Science)&#10;• Live form validation with regex patterns&#10;• Add / Edit / Delete button and menu-item state management&#10;• CSV import and export&#10;• Live search and filter across all fields&#10;• Light and Dark theme switching&#10;• Secure account creation and login via Preferences API&#10;• Thread-safe user session (double-checked locking)&#10;• Status bar feedback on all operations">
+            <font><Font size="13.0" /></font>
+        </Label>
+
+    </children>
+</VBox>

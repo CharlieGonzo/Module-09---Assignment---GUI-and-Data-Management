@@ -37,7 +37,7 @@
                 <Insets />
             </GridPane.margin>
             <children>
-                <Label alignment="CENTER" prefHeight="114.0" prefWidth="1362.0" style="-fx-border-color: BLACK;" styleClass="login_title" text="STUDENT REGISTRATION&#10;" textAlignment="CENTER" textFill="#111386" wrapText="true">
+                <Label alignment="CENTER" prefHeight="114.0" prefWidth="1362.0" style="-fx-border-color: BLACK;" styleClass="login_title" text="FARMINGDALE STUDENT PORTAL&#10;" textAlignment="CENTER" textFill="#111386" wrapText="true">
                     <font>
                         <Font name="System Bold" size="51.0" />
                     </font>
@@ -83,5 +83,9 @@
                     <Font name="System Bold" size="15.0" />
                 </font>
             </Button>
+            <Label fx:id="statusLabel" text="" wrapText="true" prefWidth="400.0"
+                   GridPane.columnIndex="1" GridPane.rowIndex="7" GridPane.columnSpan="2">
+                <font><Font size="13.0" /></font>
+            </Label>
     </children>
 </GridPane>

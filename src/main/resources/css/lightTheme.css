@@ -78,6 +78,26 @@
     -fx-background-color: lightBlue;
     -fx-text-fill: grey;
 }
+/* Disabled button – visually faded */
+.db_btn:disabled {
+    -fx-opacity: 0.4;
+    -fx-cursor: default;
+}
+
+/* ComboBox in the form panel */
+.text_field_pane .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+/* Status bar label */
+.admin_section .label {
+    -fx-font-size: 13px;
+    -fx-padding: 0 10;
+}
+
 /* scroll bar starts here */
 
 /* The increment and decrement button CSS class of scrollbar */

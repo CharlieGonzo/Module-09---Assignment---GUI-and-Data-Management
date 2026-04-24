@@ -96,6 +96,30 @@
    -fx-text-background-color:  #aa22CC;
 }
 
+/* Disabled button – visually faded */
+.db_btn:disabled {
+    -fx-opacity: 0.35;
+    -fx-cursor: default;
+}
+
+/* ComboBox in dark mode */
+.text_field_pane .combo-box {
+    -fx-background-color: #222;
+    -fx-border-color: #555;
+    -fx-border-radius: 3;
+}
+.text_field_pane .combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #222;
+}
+
+/* Status bar label */
+.admin_section .label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #aaffaa;
+    -fx-padding: 0 10;
+}
+
 /* scroll bar starts here */
 
 /* The increment and decrement button CSS class of scrollbar */
